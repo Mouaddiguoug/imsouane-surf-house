@@ -1,0 +1,129 @@
+/* One section per screen. The .snap class is set by components/behaviors/SnapScroll. */
+html.snap {
+  scroll-snap-type: y mandatory;
+  scroll-padding: 0 !important;
+  scroll-behavior: auto;
+}
+html.snap body {
+  position: relative;
+}
+html.snap main .sep {
+  display: none;
+}
+html.snap main section,
+html.snap footer {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+html.snap .rv,
+html.snap .rv img {
+  transform: none !important;
+}
+.snap-pt {
+  position: absolute;
+  left: 0;
+  width: 1px;
+  pointer-events: none;
+  visibility: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+@media (max-width: 820px) {
+  html.snap .hb {
+    --gap: 24px;
+  }
+  html.snap main img {
+    max-height: 40svh;
+  }
+  html.snap .hz {
+    padding-top: 8px !important;
+  }
+  html.snap main .hz-ph {
+    height: calc(100svh - 300px) !important;
+    min-height: 280px !important;
+  }
+  html.snap .track {
+    margin-top: 16px !important;
+  }
+  html.snap .track .card .ph,
+  html.snap .cardx .ph {
+    aspect-ratio: auto !important;
+    height: 32svh !important;
+  }
+  html.snap .track img {
+    max-height: none;
+    height: 100%;
+  }
+  html.snap .hb .ihero .fr0,
+  html.snap .ihero .fr0 {
+    height: 22svh !important;
+    min-height: 140px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  html.snap .ihero .fr0 img {
+    max-height: none;
+    height: 100%;
+  }
+  html.snap .ac .ph.big {
+    height: 40svh !important;
+  }
+  html.snap .figs > div {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+  html.snap .figs p.n {
+    margin: 0 !important;
+    line-height: 1.1;
+  }
+  html.snap .figs p {
+    margin-top: 4px !important;
+    margin-bottom: 0 !important;
+  }
+  html.snap .figs {
+    margin-top: 12px !important;
+  }
+  html.snap .split .ph {
+    aspect-ratio: auto !important;
+    height: 40svh !important;
+  }
+  html.snap .land .ph {
+    aspect-ratio: auto !important;
+    max-height: 40svh;
+  }
+  html.snap main .hz-ph img,
+  html.snap main .hz-ph {
+    max-height: none;
+  }
+}
+@media (min-width: 821px) {
+  html.snap main img {
+    max-height: calc(100svh - 190px);
+  }
+  html.snap .ac .ph.big,
+  html.snap .split .ph,
+  html.snap .book .fr0 {
+    height: calc(100svh - 190px) !important;
+    min-height: 0 !important;
+  }
+  html.snap .land .ph,
+  html.snap .two .ph,
+  html.snap .cardx .ph,
+  html.snap .card .ph {
+    aspect-ratio: auto !important;
+    height: min(46svh, 460px) !important;
+  }
+  html.snap .mag .ph {
+    aspect-ratio: auto !important;
+    height: min(calc(100svh - 230px), 560px) !important;
+  }
+  html.snap .ihero .fr0 {
+    height: min(46svh, 500px) !important;
+    min-height: 0 !important;
+  }
+  html.snap .ihero .fr0 img,
+  html.snap .card .ph img {
+    height: 100%;
+    max-height: none;
+  }
+}

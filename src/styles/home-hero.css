@@ -1,0 +1,116 @@
+/* Home hero, plus the small-screen refinements that apply on the home page only.
+   :where() keeps their specificity unchanged; :has(.hz) limits them to the home page. */
+.hz {
+  padding: clamp(14px, 1.6vw, 24px) var(--m) 0;
+}
+.hz-ph {
+  position: relative;
+  overflow: hidden;
+  background: var(--sand2);
+  height: clamp(340px, calc(100svh - 284px), 780px);
+}
+.hz-ph picture {
+  position: absolute;
+  inset: 0;
+}
+.hz-ph img {
+  object-position: 50% 30%;
+}
+.hz-o {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 24px;
+}
+.hz-o h1 {
+  color: #fff;
+  font-size: clamp(44px, 6vw, 88px);
+  line-height: 1.02;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.4);
+  animation: up 0.8s var(--ease) both;
+}
+.hz-t {
+  text-align: center;
+  padding: 24px 24px 0;
+}
+.hz-t .s {
+  font-size: 13px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hz-t .hc {
+  margin-top: 18px;
+  animation: up 0.8s var(--ease) 0.12s both;
+}
+.card h3 {
+  white-space: normal;
+}
+:root {
+  --line-s: #8e826c;
+}
+@media (max-width: 720px) {
+  .hz {
+    padding: 6px 12px 0;
+  }
+  .hz-ph {
+    height: max(300px, calc(100svh - 268px));
+  }
+  .hz-ph img {
+    object-position: 50% 50%;
+  }
+  .hz-o {
+    align-items: flex-end;
+    padding-bottom: 16%;
+  }
+  .hz-o h1 {
+    font-size: 44px;
+  }
+  .hz-t {
+    padding: 20px 16px 0;
+  }
+  .hz-t .s {
+    letter-spacing: 0.16em;
+  }
+  :where(:root:has(.hz)) .lnk {
+    padding-top: 19px;
+    margin-top: -19px;
+  }
+  :where(:root:has(.hz)) .svc,
+  :where(:root:has(.hz)) .lbx a {
+    display: inline-block;
+    padding: 13px 0;
+    margin: -13px 0;
+  }
+  :where(:root:has(.hz)) .cols li {
+    margin-bottom: 0;
+  }
+  :where(:root:has(.hz)) .cols li a,
+  :where(:root:has(.hz)) .cols p a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  :where(:root:has(.hz)) .mnav .sub a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  :where(:root:has(.hz)) .btn,
+  :where(:root:has(.hz)) .lnk,
+  :where(:root:has(.hz)) .mbook,
+  :where(:root:has(.hz)) .legal,
+  :where(:root:has(.hz)) .cols .fh,
+  :where(:root:has(.hz)) .hb-sum .sx,
+  :where(:root:has(.hz)) .chip,
+  :where(:root:has(.hz)) .mnav .sub {
+    font-size: 13px;
+  }
+  :where(:root:has(.hz)) .hb-offer {
+    border-color: var(--line-s);
+  }
+}
